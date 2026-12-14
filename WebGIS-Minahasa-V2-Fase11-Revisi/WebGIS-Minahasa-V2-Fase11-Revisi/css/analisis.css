@@ -1,0 +1,30 @@
+.gis-analysis {display:grid;gap:18px}.gis-analysis h1,.gis-analysis p{margin:0}.gis-analysis .badge{justify-self:start}.gis-controls{display:flex;flex-wrap:wrap;gap:16px;align-items:end}.gis-controls label{flex:1;min-width:160px}.gis-controls select{display:block;width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;background:white;color:#123746}.gis-controls [hidden]{display:none!important}#ga-map{height:480px;margin:14px 0;border-radius:10px;z-index:0}.gis-analysis .stats-table{overflow:auto}.gis-analysis .stats-table table{width:100%;border-collapse:collapse}.gis-analysis th,.gis-analysis td{text-align:left;padding:10px;border-bottom:1px solid #e2e8f0}@media(max-width:600px){#ga-map{height:360px}.gis-controls label{min-width:100%}}
+
+.gis-radius-finding {
+    margin: 1rem 0;
+}
+#ga-comparison {
+    margin: 1rem 0;
+}
+#ga-comparison h3 {
+    margin: 0 0 .35rem;
+}
+.gis-radius-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: .5rem;
+    margin-top: .65rem;
+}
+.gis-radius-options .btn {
+    display: grid;
+    gap: .25rem;
+    text-align: left;
+}
+.gis-radius-options .btn[aria-pressed="true"] {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+}
+.gis-radius-options .btn:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
